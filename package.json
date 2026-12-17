@@ -1,0 +1,22 @@
+{
+  "name": "arbipool-core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ArbiPool's open half: live Lighter RH and Arcus market data, funding and price arbitrage math, the public MCP server, and the ArbiStaking contract.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "build:mcp": "node scripts/build-mcp.mjs",
+    "token-info": "node scripts/token-info.mjs"
+  },
+  "dependencies": {
+    "viem": "^2.58.14"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}
